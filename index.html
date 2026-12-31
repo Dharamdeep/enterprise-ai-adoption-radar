@@ -68,11 +68,11 @@ footer{color:var(--muted);font-size:13px;line-height:1.65;padding:8px 0 48px}
 let DATA=null,active='All';
 const ACCENTS=['#38bdf8','#2dd4bf','#fb7185','#a78bfa','#fbbf24'];
 function render(){
- const cats=['All Signals',...new Set(DATA.items.map(i=>i.category))];
+ const cats=['All Signals',...new Set(DATA.items.map(i=>i.category||'Signal'))];
  document.getElementById('chips').innerHTML=cats.map(c=>`<button class="chip ${c===active?'on':''}" onclick="active='${c}';render()">${c}</button>`).join('');
  document.getElementById('items').innerHTML=DATA.items.map((i,idx)=>`
- <article class="card ${active!=='All Signals'&&i.category!==active?'hidden':''}" style="--accent:${ACCENTS[idx%5]}">
-  <span class="tag">${i.category}</span>
+ <article class="card ${active!=='All Signals'&&(i.category||'Signal')!==active?'hidden':''}" style="--accent:${ACCENTS[idx%5]}">
+  <span class="tag">${i.category||'Signal'}</span>
   <h2>${i.headline}</h2><div class="sub">${i.industry}</div>
   <div class="nums">${(i.numbers||[]).map(n=>`<div class="num"><b>${n.v}</b><span>${n.l}</span></div>`).join('')}</div>
   <ul>${(i.bullets||[i.simple]).map(b=>`<li>${b}</li>`).join('')}</ul>
@@ -86,7 +86,7 @@ function render(){
   </details>
  </article>`).join('');
 }
-fetch('data/latest.json').then(r=>r.json()).then(d=>{DATA=d;
+fetch('data/latest.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;
  document.getElementById('scope').textContent=d.scope;
  document.getElementById('date').textContent='● Briefing · '+d.date;
  document.getElementById('opening').innerHTML='<b>Today in one line:</b> '+d.opening;
