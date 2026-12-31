@@ -1,0 +1,70 @@
+{
+ "asOf": "31 December 2026",
+ "steps": [
+  {"v": 86, "l": "are scaling AI"},
+  {"v": 76, "l": "have started to see returns"},
+  {"v": 40, "l": "move most pilots into production"},
+  {"v": 34, "l": "have full AI governance"},
+  {"v": 23, "l": "run agents in production"},
+  {"v": 13, "l": "have reached top maturity"}
+ ],
+ "maturity": [
+  {"l": "Global capability centres", "v": 74.8},
+  {"l": "Financial services", "v": 70.4},
+  {"l": "Consumer and retail", "v": 67.2},
+  {"l": "Life sciences and healthcare", "v": 61.4},
+  {"l": "Manufacturing", "v": 60.6}
+ ],
+ "industries": [
+  {"n": "Banking and payments", "big": "Two-thirds", "unit": "less time to decide a risk hold", "what": "Fiserv put AI agents into the risk-hold process for its Clover merchants. False positives also fell by more than 40%.", "use": "Start where a slow manual decision has a clock on it.", "g": "Company", "s": "fiserv"},
+  {"n": "Insurance", "big": "9 in 10", "unit": "first claim reports completed by the agent", "what": "Hippo’s claims agent, Clara, takes the first call about a loss. The company reported 81% a quarter earlier, on a slightly different measure.", "use": "Automate the intake step and leave the claim decision with people.", "g": "Company", "s": "hippo"},
+  {"n": "Logistics", "big": "Minutes", "unit": "for an ocean freight quote, was 2 to 3 days", "what": "C.H. Robinson uses agents to prepare air and ocean quotes inside its own freight platform.", "use": "Put the agent inside the system people already use.", "g": "Company", "s": "chr"},
+  {"n": "Healthcare", "big": "16 min", "unit": "of paperwork saved per 8 hours of patient care", "what": "A study of 1,800 clinicians at five US academic medical centres measured AI note-taking. People who used it on at least half of visits saved 27 minutes.", "use": "Expect modest measured gains, and more from regular users.", "g": "Independent", "s": "scribe"},
+  {"n": "Manufacturing", "big": "1,950 hours", "unit": "of machine downtime avoided", "what": "BlueScope uses Siemens predictive maintenance across its sites. Siemens also reports 53 complete process stops prevented.", "use": "Count avoided stoppages, a measure plant leaders already trust.", "g": "Vendor", "s": "siemens"},
+  {"n": "Telecom and media", "big": "91%", "unit": "of employees with access are active users", "what": "EchoStar gave an AWS assistant to more than 8,000 people, with about one trained champion for every 50. Staff built over 6,000 agents. No time or money saving was published.", "use": "Copy the champion model, and add the business measure they left out.", "g": "Vendor", "s": "echostar"},
+  {"n": "Retail", "big": "3 times", "unit": "the conversion rate among assistant users", "what": "Lowe’s compared online shoppers who use its Mylow assistant with those who don’t. Keen buyers may simply be more likely to use it.", "use": "Ask for a controlled test before believing a sales lift.", "g": "Company", "s": "retail"},
+  {"n": "Technology services", "big": "50,000", "unit": "employees in a planned rollout", "what": "Tech Mahindra will deploy Gemini Enterprise to its own staff first, calling itself “Client Zero”. Helpdesk, self-service, voice and order-to-cash are the priorities. No results yet.", "use": "Clients will ask us for the same proof, so we need our own number.", "g": "Company", "s": "techm"}
+ ],
+ "trends": [
+  {"r": 0, "a": 158, "n": "Narrow agents with one measured job", "why": "The clearest results above all come from one task with a before-and-after number.", "do": "Make this the entry rule for every CoE proposal."},
+  {"r": 0, "a": 90, "n": "Live control of agents", "why": "Gartner lists agent identity among its top 2027 trends. Info-Tech expects governance to move from static policy to real-time enforcement.", "do": "Build AgentTrust checks into the first POC: identity, permission, approval, audit."},
+  {"r": 0, "a": 22, "n": "Champions, not only licences", "why": "EchoStar paired its rollout with about one champion per 50 employees.", "do": "Recruit champions in the lead POC’s user group."},
+  {"r": 1, "a": 142, "n": "Being our own first client", "why": "Tech Mahindra is making this its public sales story.", "do": "Run the lead POC internally and publish the result."},
+  {"r": 1, "a": 90, "n": "Context platforms", "why": "Gartner’s 2027 list includes platforms that give agents the company knowledge they need to act.", "do": "Test one well-kept knowledge source before buying a platform."},
+  {"r": 1, "a": 38, "n": "AI in software delivery", "why": "Citi says AI code reviews free 100,000 developer hours a week. That is self-reported.", "do": "Measure one delivery team for a full release cycle."},
+  {"r": 2, "a": 150, "n": "Agents replacing applications", "why": "Info-Tech names it as one of four shifts for 2027. Evidence at scale is still thin.", "do": "Review again in two quarters."},
+  {"r": 2, "a": 90, "n": "AI shopping assistants", "why": "Retailers report strong lifts, but without controlled tests.", "do": "Track it for retail clients only."},
+  {"r": 2, "a": 30, "n": "Sovereign technology", "why": "On Gartner’s 2027 list, and relevant to regulated and public-sector clients.", "do": "Note data-location needs in client conversations."}
+ ],
+ "pocs": [
+  {"n": "Governed helpdesk agent", "tag": "Start here", "value": 5, "effort": 3, "time": "6 weeks", "prob": "Routine IT requests such as access, password and how-to questions wait in a queue.", "build": "An agent that answers and resolves a small set of request types, with a permission check, human approval for risky actions and an audit record.", "metric": "Share of in-scope tickets resolved without a person, and time to resolve", "risk": "Out-of-date help articles give wrong answers", "fit": "Narrow agents, live control, own first client"},
+  {"n": "Pilot-to-production scorecard", "tag": "Run alongside", "value": 4, "effort": 1, "time": "3 weeks", "prob": "Pilots continue without anyone deciding whether they deserve production.", "build": "One page that scores a use case on data, owner, baseline, governance and risk, and ends in go, fix or stop.", "metric": "Share of current pilots with a recorded decision", "risk": "It becomes a form and not a decision", "fit": "Addresses the 40% production gap directly"},
+  {"n": "Champion kit", "tag": "Next", "value": 3, "effort": 2, "time": "4 weeks", "prob": "People have AI tools but don’t use them in daily work.", "build": "A playbook, short training and a usage view, tested with one team and its champions.", "metric": "Weekly active use, plus one business measure the team picks", "risk": "High usage with no business result", "fit": "Adoption offer for clients"},
+  {"n": "Claims or request intake agent", "tag": "After the first result", "value": 5, "effort": 5, "time": "10 to 12 weeks", "prob": "Clients take first reports by phone and re-key them.", "build": "An agent that collects the first report, checks it is complete and hands it to a person to decide.", "metric": "Share of complete intakes, and handling time", "risk": "Needs a client partner and personal-data clearance", "fit": "Insurance, banking and healthcare clients"}
+ ],
+ "plan": [
+  {"s": 1, "e": 1, "n": "Record the baseline", "d": "Pick 3 to 5 request types and measure today’s volume and time"},
+  {"s": 2, "e": 2, "n": "Set the controls", "d": "Agent identity, permissions, approval steps and audit log"},
+  {"s": 2, "e": 3, "n": "Build", "d": "Connect the help articles and the ticket system"},
+  {"s": 4, "e": 4, "n": "Shadow run", "d": "The agent drafts, people answer, and we compare"},
+  {"s": 5, "e": 6, "n": "Live with a small group", "d": "Real tickets, with people approving risky actions"},
+  {"s": 6, "e": 6, "n": "Decide", "d": "Publish before and after, then scale, fix or stop"}
+ ],
+ "sources": {
+  "pwc": {"g": "Survey", "t": "PwC India, AI Readiness and Maturity Index 2026", "n": "230 enterprises, May to June 2026. Answers are self-reported.", "u": "https://www.pwc.in/press-releases/2026/86--of-indian-enterprises-surveyed-are-scaling-ai--but-only-13--.html"},
+  "scribe": {"g": "Independent", "t": "STAT, on the multisite AI scribe study", "n": "1,800 clinicians, five academic medical centres.", "u": "https://www.statnews.com/2026/04/01/ai-ambient-scribes-modest-time-savings-clinical-documentation/"},
+  "fiserv": {"g": "Company", "t": "Fiserv, Q3 2026 earnings call", "n": "Statement by the CEO, 3 November 2026.", "u": "https://www.webull.com/news/15860232425413632"},
+  "hippo": {"g": "Company", "t": "AI Media House, on Hippo’s Q3 2026 call", "n": "One report of the CEO’s remarks. Confirm against the transcript.", "u": "https://aimmediahouse.com/banking/hippos-ai-claims-agent-succeeds-on-9-in-10-first-loss-reports"},
+  "chr": {"g": "Company", "t": "C.H. Robinson agent expansion, employee post", "n": "Weakest source on the page. Replace it with a company release.", "u": "https://nl.linkedin.com/in/remco-bos-14345694"},
+  "siemens": {"g": "Vendor", "t": "Siemens, Industrial AI in manufacturing", "n": "Published by the supplier of the product.", "u": "https://www.siemens.com/en-us/company/insights/us-stories/industrial-ai-manufacturing-changes/"},
+  "echostar": {"g": "Vendor", "t": "AWS, how EchoStar put AI in every employee’s hands", "n": "Published by the supplier of the product.", "u": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/"},
+  "retail": {"g": "Company", "t": "AI Media House, Retail AI in 2026", "n": "Reports Lowe’s own comparison, not a controlled test.", "u": "https://aimmediahouse.com/retail/retail-ai-in-2026-what-moved-revenue-and-what-didnt"},
+  "techm": {"g": "Company", "t": "Tech Mahindra and Google Cloud announcement", "n": "3 December 2026. A plan, not a result.", "u": "https://www.zawya.com/en/press-release/companies-news/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-2735857"},
+  "gartner": {"g": "Analyst", "t": "Gartner, Top Strategic Technology Trends for 2027", "n": "Analyst opinion, October 2026.", "u": "https://www.gartner.com/en/articles/top-technology-trends-2027"},
+  "cancel": {"g": "Analyst", "t": "Gartner, forecast on agentic AI project cancellations", "n": "A prediction made in June 2025.", "u": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"},
+  "infotech": {"g": "Analyst", "t": "Info-Tech Research Group, AI Trends 2027", "n": "Analyst opinion, December 2026.", "u": "https://www.infotech.com/about/press-releases/infotech-s-2027-ai-trends-report-identifies-four-critical-shifts-enterprises-must-navigate-to-deliver-ai-results"},
+  "citi": {"g": "Company", "t": "Lucidate, on hours saved by AI coding in banks", "n": "Secondary analysis of Citi’s own figure.", "u": "https://lucidate.substack.com/p/banks-have-counted-the-hours-their"},
+  "desk": {"g": "Vendor", "t": "Eesel, can AI handle IT support tickets?", "n": "Vendor guide. Includes the 15% InDebted example.", "u": "https://www.eesel.ai/blog/can-ai-handle-it-support-tickets"},
+  "desk2": {"g": "Vendor", "t": "Sim, IT ticket deflection benchmarks for 2026", "n": "Includes the 88% Broadcom figure reported by Moveworks.", "u": "https://www.sim.ai/library/realistic-it-ticket-deflection-ai-resolution-rate-benchmarks-2026"}
+ }
+}
