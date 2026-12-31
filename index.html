@@ -2,34 +2,80 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Enterprise AI Adoption Radar</title>
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0b1220;color:#e8edf7}
-.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
-h1{font-size:30px;margin:0 0 6px}.scope{color:#9fb0cc;margin:0 0 4px}.date{color:#7dd3fc;font-weight:600}
-.opening{background:#13203c;border:1px solid #24406e;border-radius:14px;padding:16px 18px;margin:18px 0;font-size:17px;line-height:1.5}
-.card{background:#111a2e;border:1px solid #22345c;border-radius:14px;padding:18px;margin:14px 0}
-.tag{display:inline-block;background:#1d3a6e;color:#bfdbfe;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-h2{font-size:20px;margin:10px 0 8px}p{line-height:1.55;margin:8px 0}.label{color:#7dd3fc;font-weight:700}
-.say{background:#0f2a1d;border-left:4px solid #34d399;padding:10px 14px;border-radius:8px;font-style:italic}
-a{color:#93c5fd}.boss{background:#2a1f0f;border:1px solid #6e521f;border-radius:14px;padding:16px 18px;margin-top:20px}
-footer{color:#7c8db0;font-size:13px;margin-top:28px;line-height:1.5}
-</style></head><body><div class="wrap">
+:root{--ink:#14213d;--muted:#5b6b8c;--bg:#f4f7fc;--card:#fff;--line:#e2e9f5;--blue:#2563eb;--teal:#0d9488;--amber:#d97706;--violet:#7c3aed;--rose:#e11d48}
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;background:var(--bg);color:var(--ink)}
+.hero{background:linear-gradient(120deg,#0f2a5c,#2563eb 55%,#0d9488);color:#fff;padding:34px 20px 26px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+.hero h1{margin:0;font-size:clamp(26px,4.5vw,40px);letter-spacing:-.02em}
+.hero .scope{opacity:.92;margin:8px 0 4px;font-size:16px;max-width:760px;line-height:1.5}
+.hero .date{display:inline-block;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-top:8px}
+.opening{background:#fff;border-radius:16px;padding:18px 20px;margin:-18px auto 0;box-shadow:0 10px 30px rgba(20,33,61,.12);font-size:17px;line-height:1.55}
+.opening b{color:var(--blue)}
+.takeaways{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
+.take{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:14px 16px;font-weight:700;line-height:1.4}
+.take span{display:block;color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.chip:hover{border-color:var(--blue)}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:14px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 4px 16px rgba(20,33,61,.05);display:flex;flex-direction:column}
+.tag{align-self:flex-start;color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.c0{background:var(--blue)}.c1{background:var(--teal)}.c2{background:var(--rose)}.c3{background:var(--violet)}.c4{background:var(--amber)}
+.card h2{font-size:20px;line-height:1.3;margin:12px 0 6px}
+.sub{color:var(--muted);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.nums{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.num{background:#eef4ff;border-radius:12px;padding:10px 14px;min-width:96px}
+.num b{display:block;font-size:22px;color:var(--blue);line-height:1.1}
+.num span{font-size:12px;color:var(--muted);font-weight:600}
+ul{margin:6px 0 10px;padding-left:20px;line-height:1.55}li{margin:5px 0}
+details{margin-top:auto;border-top:1px dashed var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:800;color:var(--blue)}
+details p{line-height:1.55;margin:10px 0}.label{font-weight:800}
+.say{background:#ecfdf5;border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;font-style:italic}
+a{color:var(--blue);font-weight:700}
+.boss{background:#fff7e8;border:1.5px solid #f3d9a4;border-radius:16px;padding:18px 20px;margin:20px 0;font-size:16px;line-height:1.55}
+footer{color:var(--muted);font-size:13px;line-height:1.6;padding:10px 0 44px}
+.hidden{display:none}
+</style></head><body>
+<header class="hero"><div class="wrap">
 <h1>Enterprise AI Adoption Radar</h1>
-<p class="scope" id="scope"></p><p class="date" id="date"></p>
-<div class="opening" id="opening"></div><div id="items"></div>
-<div class="boss"><span class="label">Question for the boss:</span> <span id="boss"></span></div>
-<footer>Daily POC for an AI Center of Excellence. Sources are linked on every card; vendor claims and survey self-reports are labelled in the evidence. Headline data: GDELT (free, with credit) and publisher sources.</footer>
-</div>
+<p class="scope" id="scope"></p><span class="date" id="date"></span>
+</div></header>
+<main class="wrap">
+<section class="opening" id="opening"></section>
+<section class="takeaways" id="takeaways"></section>
+<nav class="chips" id="chips" aria-label="Categories"></nav>
+<section class="grid" id="items"></section>
+<section class="boss"><span class="label">Question for the boss:</span> <span id="boss"></span></section>
+<footer>Daily POC for an AI Center of Excellence. Every card links to its source; vendor claims and survey self-reports are labelled in the evidence. Tap a category to filter, tap “More detail” on any card for evidence, CoE value and the POC idea.</footer>
+</main>
 <script>
-fetch('data/latest.json').then(r=>r.json()).then(d=>{
+let DATA=null,active='All';
+function render(){
+ const cats=['All',...new Set(DATA.items.map(i=>i.category))];
+ document.getElementById('chips').innerHTML=cats.map(c=>`<button class="chip ${c===active?'on':''}" onclick="active='${c}';render()">${c}</button>`).join('');
+ document.getElementById('items').innerHTML=DATA.items.map((i,idx)=>`
+ <article class="card ${active!=='All'&&i.category!==active?'hidden':''}">
+  <span class="tag c${idx%5}">${i.category}</span>
+  <h2>${i.headline}</h2><div class="sub">${i.industry}</div>
+  <div class="nums">${(i.numbers||[]).map(n=>`<div class="num"><b>${n.v}</b><span>${n.l}</span></div>`).join('')}</div>
+  <ul>${(i.bullets||[i.simple]).map(b=>`<li>${b}</li>`).join('')}</ul>
+  <details><summary>More detail</summary>
+   <p>${i.simple}</p>
+   <p><span class="label">Evidence:</span> ${i.evidence}</p>
+   <p><span class="label">Value for the CoE:</span> ${i.value}</p>
+   <p><span class="label">POC idea:</span> ${i.poc}</p>
+   <p class="say">&ldquo;${i.say}&rdquo;</p>
+   <p><a href="${i.source}" target="_blank" rel="noopener">Open source</a></p>
+  </details>
+ </article>`).join('');
+}
+fetch('data/latest.json').then(r=>r.json()).then(d=>{DATA=d;
  document.getElementById('scope').textContent=d.scope;
- document.getElementById('date').textContent='Briefing for '+d.date;
- document.getElementById('opening').textContent=d.opening;
+ document.getElementById('date').textContent='Briefing · '+d.date;
+ document.getElementById('opening').innerHTML='<b>Today in one line:</b> '+d.opening;
  document.getElementById('boss').textContent=d.boss_question;
- document.getElementById('items').innerHTML=d.items.map(i=>`
-  <article class="card"><span class="tag">${i.industry}</span><h2>${i.headline}</h2>
-  <p>${i.simple}</p><p><span class="label">Evidence:</span> ${i.evidence}</p>
-  <p><span class="label">Value for the CoE:</span> ${i.value}</p>
-  <p><span class="label">POC idea:</span> ${i.poc}</p>
-  <p class="say">&ldquo;${i.say}&rdquo;</p><p><a href="${i.source}" target="_blank" rel="noopener">Source</a></p></article>`).join('');
+ document.getElementById('takeaways').innerHTML=(d.takeaways||[]).map((t,i)=>`<div class="take"><span>Takeaway ${i+1}</span>${t}</div>`).join('');
+ render();
 }).catch(()=>{document.getElementById('opening').textContent='Briefing data could not be loaded.'});
 </script></body></html>
