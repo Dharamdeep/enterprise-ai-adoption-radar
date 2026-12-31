@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise AI Adoption Radar</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0b1220;color:#e8edf7}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:30px;margin:0 0 6px}.scope{color:#9fb0cc;margin:0 0 4px}.date{color:#7dd3fc;font-weight:600}
+.opening{background:#13203c;border:1px solid #24406e;border-radius:14px;padding:16px 18px;margin:18px 0;font-size:17px;line-height:1.5}
+.card{background:#111a2e;border:1px solid #22345c;border-radius:14px;padding:18px;margin:14px 0}
+.tag{display:inline-block;background:#1d3a6e;color:#bfdbfe;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+h2{font-size:20px;margin:10px 0 8px}p{line-height:1.55;margin:8px 0}.label{color:#7dd3fc;font-weight:700}
+.say{background:#0f2a1d;border-left:4px solid #34d399;padding:10px 14px;border-radius:8px;font-style:italic}
+a{color:#93c5fd}.boss{background:#2a1f0f;border:1px solid #6e521f;border-radius:14px;padding:16px 18px;margin-top:20px}
+footer{color:#7c8db0;font-size:13px;margin-top:28px;line-height:1.5}
+</style></head><body><div class="wrap">
+<h1>Enterprise AI Adoption Radar</h1>
+<p class="scope" id="scope"></p><p class="date" id="date"></p>
+<div class="opening" id="opening"></div><div id="items"></div>
+<div class="boss"><span class="label">Question for the boss:</span> <span id="boss"></span></div>
+<footer>Daily POC for an AI Center of Excellence. Sources are linked on every card; vendor claims and survey self-reports are labelled in the evidence. Headline data: GDELT (free, with credit) and publisher sources.</footer>
+</div>
+<script>
+fetch('data/latest.json').then(r=>r.json()).then(d=>{
+ document.getElementById('scope').textContent=d.scope;
+ document.getElementById('date').textContent='Briefing for '+d.date;
+ document.getElementById('opening').textContent=d.opening;
+ document.getElementById('boss').textContent=d.boss_question;
+ document.getElementById('items').innerHTML=d.items.map(i=>`
+  <article class="card"><span class="tag">${i.industry}</span><h2>${i.headline}</h2>
+  <p>${i.simple}</p><p><span class="label">Evidence:</span> ${i.evidence}</p>
+  <p><span class="label">Value for the CoE:</span> ${i.value}</p>
+  <p><span class="label">POC idea:</span> ${i.poc}</p>
+  <p class="say">&ldquo;${i.say}&rdquo;</p><p><a href="${i.source}" target="_blank" rel="noopener">Source</a></p></article>`).join('');
+}).catch(()=>{document.getElementById('opening').textContent='Briefing data could not be loaded.'});
+</script></body></html>
