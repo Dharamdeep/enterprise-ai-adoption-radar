@@ -56,7 +56,10 @@
    "what": "Fiserv put AI agents into the risk-hold process for its Clover merchants. False positives also fell by more than 40%.",
    "use": "Start where a slow manual decision has a clock on it.",
    "g": "Company",
-   "s": "fiserv"
+   "s": "fiserv",
+   "c": "Fiserv",
+   "pic": "bank",
+   "hook": "less time to decide whether a payment hold is fraud"
   },
   {
    "n": "Insurance",
@@ -65,7 +68,10 @@
    "what": "Hippo’s claims agent, Clara, takes the first call about a loss. The company reported 81% a quarter earlier, on a slightly different measure.",
    "use": "Automate the intake step and leave the claim decision with people.",
    "g": "Company",
-   "s": "hippo"
+   "s": "hippo",
+   "c": "Hippo",
+   "pic": "ins",
+   "hook": "first claim calls completed by an AI agent"
   },
   {
    "n": "Logistics",
@@ -74,7 +80,10 @@
    "what": "C.H. Robinson uses agents to prepare air and ocean quotes inside its own freight platform.",
    "use": "Put the agent inside the system people already use.",
    "g": "Company",
-   "s": "chr"
+   "s": "chr",
+   "c": "C.H. Robinson",
+   "pic": "ship",
+   "hook": "for an ocean freight quote that took 2 to 3 days"
   },
   {
    "n": "Healthcare",
@@ -83,7 +92,10 @@
    "what": "A study of 1,800 clinicians at five US academic medical centres measured AI note-taking. People who used it on at least half of visits saved 27 minutes.",
    "use": "Expect modest measured gains, and more from regular users.",
    "g": "Independent",
-   "s": "scribe"
+   "s": "scribe",
+   "c": "Five US medical centres",
+   "pic": "health",
+   "hook": "of paperwork saved per 8 hours of patient care"
   },
   {
    "n": "Manufacturing",
@@ -92,7 +104,10 @@
    "what": "BlueScope uses Siemens predictive maintenance across its sites. Siemens also reports 53 complete process stops prevented.",
    "use": "Count avoided stoppages, a measure plant leaders already trust.",
    "g": "Vendor",
-   "s": "siemens"
+   "s": "siemens",
+   "c": "BlueScope with Siemens",
+   "pic": "mfg",
+   "hook": "of machine downtime avoided"
   },
   {
    "n": "Telecom and media",
@@ -101,7 +116,10 @@
    "what": "EchoStar gave an AWS assistant to more than 8,000 people, with about one trained champion for every 50. Staff built over 6,000 agents. No time or money saving was published.",
    "use": "Copy the champion model, and add the business measure they left out.",
    "g": "Vendor",
-   "s": "echostar"
+   "s": "echostar",
+   "c": "EchoStar",
+   "pic": "tel",
+   "hook": "of staff with access actively use AI"
   },
   {
    "n": "Retail",
@@ -110,7 +128,10 @@
    "what": "Lowe’s compared online shoppers who use its Mylow assistant with those who don’t. Keen buyers may simply be more likely to use it.",
    "use": "Ask for a controlled test before believing a sales lift.",
    "g": "Company",
-   "s": "retail"
+   "s": "retail",
+   "c": "Lowe’s",
+   "pic": "shop",
+   "hook": "the conversion rate when shoppers use its AI assistant"
   },
   {
    "n": "Technology services",
@@ -119,7 +140,10 @@
    "what": "Tech Mahindra will deploy Gemini Enterprise to its own staff first, calling itself “Client Zero”. Helpdesk, self-service, voice and order-to-cash are the priorities. No results yet.",
    "use": "Clients will ask us for the same proof, so we need our own number.",
    "g": "Company",
-   "s": "techm"
+   "s": "techm",
+   "c": "Tech Mahindra",
+   "pic": "tech",
+   "hook": "employees to get AI agents, before it sells them to clients"
   }
  ],
  "trends": [
@@ -419,6 +443,28 @@
    "what": "The agents work in 12 Indian languages on Sarvam’s platform, for payment reminders, collections and cross-selling. Call volume is reported, but the business result is not.",
    "use": "Consider Indian-language voice for the later intake agent.",
    "s": "voice"
+  }
+ ],
+ "strip": [
+  {
+   "k": "New",
+   "t": "RBI sets rules for AI agents at banks and NBFCs",
+   "h": "#latest"
+  },
+  {
+   "k": "New",
+   "t": "81% of firms surveyed had an AI agent security incident",
+   "h": "#latest"
+  },
+  {
+   "k": "Emerging",
+   "t": "Agents are getting their own identity and live controls",
+   "h": "#trends"
+  },
+  {
+   "k": "Emerging",
+   "t": "IT firms are becoming their own first AI client",
+   "h": "#trends"
   }
  ]
 }
