@@ -1,470 +1,496 @@
 {
- "asOf": "31 December 2026",
- "steps": [
+ "asOf": "2 January 2027",
+ "cases": [
   {
-   "v": 86,
-   "l": "are scaling AI"
-  },
-  {
-   "v": 76,
-   "l": "have started to see returns"
-  },
-  {
-   "v": 40,
-   "l": "move most pilots into production"
-  },
-  {
-   "v": 34,
-   "l": "have full AI governance"
-  },
-  {
-   "v": 23,
-   "l": "run agents in production"
-  },
-  {
-   "v": 13,
-   "l": "have reached top maturity"
-  }
- ],
- "maturity": [
-  {
-   "l": "Global capability centres",
-   "v": 74.8
-  },
-  {
-   "l": "Financial services",
-   "v": 70.4
-  },
-  {
-   "l": "Consumer and retail",
-   "v": 67.2
-  },
-  {
-   "l": "Life sciences and healthcare",
-   "v": 61.4
-  },
-  {
-   "l": "Manufacturing",
-   "v": 60.6
-  }
- ],
- "industries": [
-  {
-   "n": "Banking and payments",
-   "big": "Two-thirds",
-   "unit": "less time to decide a risk hold",
-   "what": "Fiserv put AI agents into the risk-hold process for its Clover merchants. False positives also fell by more than 40%.",
-   "use": "Start where a slow manual decision has a clock on it.",
+   "act": "Customer service",
+   "ind": "Financial services",
+   "co": "Klarna",
+   "place": "Sweden",
+   "reg": "Europe",
+   "bt": "Lower cost",
+   "big": "80%",
+   "unit": "of customer chats handled by AI in 2025",
+   "how": "An assistant answers routine payment and order questions. Klarna estimates it saved about $59 million in 2025. It also began rehiring people for complex cases after quality slipped.",
    "g": "Company",
-   "s": "fiserv",
-   "c": "Fiserv",
-   "pic": "bank",
-   "hook": "less time to decide whether a payment hold is fraud"
+   "t": "Review of Klarna’s figures",
+   "u": "https://fourweekmba.com/did-klarnas-ai-customer-service-fail/",
+   "note": "From Klarna’s own reporting, read through secondary coverage.",
+   "pic": "chat",
+   "hook": "of customer chats handled by an AI assistant"
   },
   {
-   "n": "Insurance",
-   "big": "9 in 10",
-   "unit": "first claim reports completed by the agent",
-   "what": "Hippo’s claims agent, Clara, takes the first call about a loss. The company reported 81% a quarter earlier, on a slightly different measure.",
-   "use": "Automate the intake step and leave the claim decision with people.",
-   "g": "Company",
-   "s": "hippo",
-   "c": "Hippo",
-   "pic": "ins",
-   "hook": "first claim calls completed by an AI agent"
+   "act": "Fighting fraud",
+   "ind": "Financial services",
+   "co": "HSBC",
+   "place": "United Kingdom",
+   "reg": "Europe",
+   "bt": "Better quality",
+   "big": "60%",
+   "unit": "fewer false alerts in money-laundering checks",
+   "how": "AI reviews transactions for suspicious patterns. HSBC also found two to four times as much suspicious activity as before.",
+   "g": "Vendor",
+   "t": "Google Cloud, on HSBC",
+   "u": "https://cloud.google.com/blog/topics/financial-services/how-hsbc-fights-money-launderers-with-artificial-intelligence",
+   "note": "Measured by HSBC, published by its supplier in 2023.",
+   "pic": "card",
+   "hook": "fewer false alerts in money-laundering checks"
   },
   {
-   "n": "Logistics",
-   "big": "Minutes",
-   "unit": "for an ocean freight quote, was 2 to 3 days",
-   "what": "C.H. Robinson uses agents to prepare air and ocean quotes inside its own freight platform.",
-   "use": "Put the agent inside the system people already use.",
-   "g": "Company",
-   "s": "chr",
-   "c": "C.H. Robinson",
-   "pic": "ship",
-   "hook": "for an ocean freight quote that took 2 to 3 days"
-  },
-  {
-   "n": "Healthcare",
-   "big": "16 min",
-   "unit": "of paperwork saved per 8 hours of patient care",
-   "what": "A study of 1,800 clinicians at five US academic medical centres measured AI note-taking. People who used it on at least half of visits saved 27 minutes.",
-   "use": "Expect modest measured gains, and more from regular users.",
+   "act": "Writing software",
+   "ind": "Technology and telecom",
+   "co": "Microsoft, Accenture and one more",
+   "place": "United States and others",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "26%",
+   "unit": "more tasks completed by developers",
+   "how": "An assistant suggests code as developers type. In three controlled trials with 4,867 developers, newer staff gained the most.",
    "g": "Independent",
-   "s": "scribe",
-   "c": "Five US medical centres",
-   "pic": "health",
-   "hook": "of paperwork saved per 8 hours of patient care"
+   "t": "Management Science field experiments",
+   "u": "https://papers.ssrn.com/abstract=4945566",
+   "note": "Randomised trials. Results varied between companies.",
+   "pic": "code",
+   "hook": "more tasks completed by developers using AI"
   },
   {
-   "n": "Manufacturing",
+   "act": "Discovering medicines",
+   "ind": "Healthcare and pharma",
+   "co": "Novo Nordisk",
+   "place": "Denmark",
+   "reg": "Europe",
+   "bt": "Faster work",
+   "big": "8 to 3",
+   "unit": "design and test rounds for a new molecule",
+   "how": "AI predicts which molecules are worth making. Each round also fell from eight weeks to four.",
+   "g": "Company",
+   "t": "Reuters, November 2026",
+   "u": "https://finance.yahoo.com/healthcare/articles/big-pharma-eye-anthropic-says-110145414.html",
+   "note": "Company statement reported by Reuters.",
+   "pic": "flask",
+   "hook": "rounds of design and testing for a new molecule"
+  },
+  {
+   "act": "Keeping machines running",
+   "ind": "Manufacturing",
+   "co": "BlueScope with Siemens",
+   "place": "Australia",
+   "reg": "Asia-Pacific",
+   "bt": "Lower cost",
    "big": "1,950 hours",
    "unit": "of machine downtime avoided",
-   "what": "BlueScope uses Siemens predictive maintenance across its sites. Siemens also reports 53 complete process stops prevented.",
-   "use": "Count avoided stoppages, a measure plant leaders already trust.",
+   "how": "AI watches sensor data and warns before a machine fails. Siemens also reports 53 complete process stops prevented.",
    "g": "Vendor",
-   "s": "siemens",
-   "c": "BlueScope with Siemens",
-   "pic": "mfg",
+   "t": "Siemens",
+   "u": "https://www.siemens.com/en-us/company/insights/us-stories/industrial-ai-manufacturing-changes/",
+   "note": "Published by the supplier.",
+   "pic": "arm",
    "hook": "of machine downtime avoided"
   },
   {
-   "n": "Telecom and media",
-   "big": "91%",
-   "unit": "of employees with access are active users",
-   "what": "EchoStar gave an AWS assistant to more than 8,000 people, with about one trained champion for every 50. Staff built over 6,000 agents. No time or money saving was published.",
-   "use": "Copy the champion model, and add the business measure they left out.",
-   "g": "Vendor",
-   "s": "echostar",
-   "c": "EchoStar",
-   "pic": "tel",
-   "hook": "of staff with access actively use AI"
-  },
-  {
-   "n": "Retail",
-   "big": "3 times",
-   "unit": "the conversion rate among assistant users",
-   "what": "Lowe’s compared online shoppers who use its Mylow assistant with those who don’t. Keen buyers may simply be more likely to use it.",
-   "use": "Ask for a controlled test before believing a sales lift.",
+   "act": "Closing the books",
+   "ind": "Financial services",
+   "co": "Morgan Stanley",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "2 to 3 hours",
+   "unit": "to reconcile a trading book, was up to 6",
+   "how": "Agents find mismatches in daily profit and loss and propose fixes. Controllers approve or correct each one.",
    "g": "Company",
-   "s": "retail",
-   "c": "Lowe’s",
-   "pic": "shop",
-   "hook": "the conversion rate when shoppers use its AI assistant"
+   "t": "Aioniq, on the FIXR agents",
+   "u": "https://blog.aioniq.org/morgan-stanleys-fixr-cuts-p-l-time-by-making-agents-less-autonomous/",
+   "note": "Bank executive’s figure, first reported by VentureBeat.",
+   "pic": "book",
+   "hook": "to reconcile a trading book that took up to 6"
   },
   {
-   "n": "Technology services",
-   "big": "50,000",
-   "unit": "employees in a planned rollout",
-   "what": "Tech Mahindra will deploy Gemini Enterprise to its own staff first, calling itself “Client Zero”. Helpdesk, self-service, voice and order-to-cash are the priorities. No results yet.",
-   "use": "Clients will ask us for the same proof, so we need our own number.",
+   "act": "Answering employees",
+   "ind": "Technology and telecom",
+   "co": "IBM",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Lower cost",
+   "big": "94%",
+   "unit": "of common HR questions settled without a person",
+   "how": "AskHR handles leave, pay and policy requests. IBM says it helped cut HR operating cost by 40% over four years, as part of a wider change.",
    "g": "Company",
-   "s": "techm",
-   "c": "Tech Mahindra",
-   "pic": "tech",
-   "hook": "employees to get AI agents, before it sells them to clients"
-  }
- ],
- "trends": [
-  {
-   "r": 0,
-   "a": 158,
-   "n": "Narrow agents with one measured job",
-   "why": "The clearest results above all come from one task with a before-and-after number.",
-   "do": "Make this the entry rule for every CoE proposal."
+   "t": "IBM case study",
+   "u": "https://ibm.com/case-studies/ibm-askhr",
+   "note": "IBM also sells this technology.",
+   "pic": "id",
+   "hook": "of common HR questions settled without a person"
   },
   {
-   "r": 0,
-   "a": 90,
-   "n": "Live control of agents",
-   "why": "Gartner lists agent identity among its top 2027 trends. Info-Tech expects governance to move from static policy to real-time enforcement.",
-   "do": "Build AgentTrust checks into the first POC: identity, permission, approval, audit."
+   "act": "Making marketing",
+   "ind": "Retail and consumer",
+   "co": "Mondelez",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Lower cost",
+   "big": "30 to 50%",
+   "unit": "lower content production cost expected",
+   "how": "AI makes short product videos and animations for brands such as Chips Ahoy and Milka. It avoids human likenesses for now.",
+   "g": "Company",
+   "t": "Reuters, October 2025",
+   "u": "https://www.yahoo.com/news/articles/oreo-maker-mondelez-generative-ai-191729753.html",
+   "note": "An executive’s estimate, not a final result.",
+   "pic": "horn",
+   "hook": "lower content cost expected for its brands"
   },
   {
-   "r": 0,
-   "a": 22,
-   "n": "Champions, not only licences",
-   "why": "EchoStar paired its rollout with about one champion per 50 employees.",
-   "do": "Recruit champions in the lead POC’s user group."
+   "act": "Planning deliveries",
+   "ind": "Retail and consumer",
+   "co": "Walmart",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Lower cost",
+   "big": "30 million",
+   "unit": "driving miles avoided",
+   "how": "Software plans how trailers are packed and which routes lorries take, avoiding empty trips.",
+   "g": "Company",
+   "t": "Walmart announcement, March 2024",
+   "u": "https://www.businesswire.com/news/home/20240314754136/en",
+   "note": "Older figure. Uses optimisation software, not generative AI.",
+   "pic": "truck",
+   "hook": "driving miles avoided by better routes"
   },
   {
-   "r": 1,
-   "a": 142,
-   "n": "Being our own first client",
-   "why": "Tech Mahindra is making this its public sales story.",
-   "do": "Run the lead POC internally and publish the result."
+   "act": "Across a whole company",
+   "ind": "Financial services",
+   "co": "DBS Bank",
+   "place": "Singapore",
+   "reg": "Asia-Pacific",
+   "bt": "More sales",
+   "big": "S$1 billion",
+   "unit": "of value from data and AI in 2025",
+   "how": "More than 430 uses, including lending, customer calls and early signs of borrower stress. The 2024 figure was S$750 million.",
+   "g": "Company",
+   "t": "DBS annual report 2025",
+   "u": "https://www.dbs.com/annualreports/2025/i/pdf/dbs-ar-2025.pdf",
+   "note": "DBS’s own estimate. It is not the same as profit.",
+   "pic": "bank",
+   "hook": "of value from more than 430 AI uses in one year"
   },
   {
-   "r": 1,
-   "a": 90,
-   "n": "Context platforms",
-   "why": "Gartner’s 2027 list includes platforms that give agents the company knowledge they need to act.",
-   "do": "Test one well-kept knowledge source before buying a platform."
-  },
-  {
-   "r": 1,
-   "a": 38,
-   "n": "AI in software delivery",
-   "why": "Citi says AI code reviews free 100,000 developer hours a week. That is self-reported.",
-   "do": "Measure one delivery team for a full release cycle."
-  },
-  {
-   "r": 2,
-   "a": 150,
-   "n": "Agents replacing applications",
-   "why": "Info-Tech names it as one of four shifts for 2027. Evidence at scale is still thin.",
-   "do": "Review again in two quarters."
-  },
-  {
-   "r": 2,
-   "a": 90,
-   "n": "AI shopping assistants",
-   "why": "Retailers report strong lifts, but without controlled tests.",
-   "do": "Track it for retail clients only."
-  },
-  {
-   "r": 2,
-   "a": 30,
-   "n": "Sovereign technology",
-   "why": "On Gartner’s 2027 list, and relevant to regulated and public-sector clients.",
-   "do": "Note data-location needs in client conversations."
-  }
- ],
- "pocs": [
-  {
-   "n": "Governed helpdesk agent",
-   "tag": "Start here",
-   "value": 5,
-   "effort": 3,
-   "time": "6 weeks",
-   "prob": "Routine IT requests such as access, password and how-to questions wait in a queue.",
-   "build": "An agent that answers and resolves a small set of request types, with a permission check, human approval for risky actions and an audit record.",
-   "metric": "Share of in-scope tickets resolved without a person, and time to resolve",
-   "risk": "Out-of-date help articles give wrong answers",
-   "fit": "Narrow agents, live control, own first client"
-  },
-  {
-   "n": "Pilot-to-production scorecard",
-   "tag": "Run alongside",
-   "value": 4,
-   "effort": 1,
-   "time": "3 weeks",
-   "prob": "Pilots continue without anyone deciding whether they deserve production.",
-   "build": "One page that scores a use case on data, owner, baseline, governance and risk, and ends in go, fix or stop.",
-   "metric": "Share of current pilots with a recorded decision",
-   "risk": "It becomes a form and not a decision",
-   "fit": "Addresses the 40% production gap directly"
-  },
-  {
-   "n": "Champion kit",
-   "tag": "Next",
-   "value": 3,
-   "effort": 2,
-   "time": "4 weeks",
-   "prob": "People have AI tools but don’t use them in daily work.",
-   "build": "A playbook, short training and a usage view, tested with one team and its champions.",
-   "metric": "Weekly active use, plus one business measure the team picks",
-   "risk": "High usage with no business result",
-   "fit": "Adoption offer for clients"
-  },
-  {
-   "n": "Claims or request intake agent",
-   "tag": "After the first result",
-   "value": 5,
-   "effort": 5,
-   "time": "10 to 12 weeks",
-   "prob": "Clients take first reports by phone and re-key them.",
-   "build": "An agent that collects the first report, checks it is complete and hands it to a person to decide.",
-   "metric": "Share of complete intakes, and handling time",
-   "risk": "Needs a client partner and personal-data clearance",
-   "fit": "Insurance, banking and healthcare clients"
-  }
- ],
- "plan": [
-  {
-   "s": 1,
-   "e": 1,
-   "n": "Record the baseline",
-   "d": "Pick 3 to 5 request types and measure today’s volume and time"
-  },
-  {
-   "s": 2,
-   "e": 2,
-   "n": "Set the controls",
-   "d": "Agent identity, permissions, approval steps and audit log"
-  },
-  {
-   "s": 2,
-   "e": 3,
-   "n": "Build",
-   "d": "Connect the help articles and the ticket system"
-  },
-  {
-   "s": 4,
-   "e": 4,
-   "n": "Shadow run",
-   "d": "The agent drafts, people answer, and we compare"
-  },
-  {
-   "s": 5,
-   "e": 6,
-   "n": "Live with a small group",
-   "d": "Real tickets, with people approving risky actions"
-  },
-  {
-   "s": 6,
-   "e": 6,
-   "n": "Decide",
-   "d": "Publish before and after, then scale, fix or stop"
-  }
- ],
- "sources": {
-  "pwc": {
-   "g": "Survey",
-   "t": "PwC India, AI Readiness and Maturity Index 2026",
-   "n": "230 enterprises, May to June 2026. Answers are self-reported.",
-   "u": "https://www.pwc.in/press-releases/2026/86--of-indian-enterprises-surveyed-are-scaling-ai--but-only-13--.html"
-  },
-  "scribe": {
-   "g": "Independent",
-   "t": "STAT, on the multisite AI scribe study",
-   "n": "1,800 clinicians, five academic medical centres.",
-   "u": "https://www.statnews.com/2026/04/01/ai-ambient-scribes-modest-time-savings-clinical-documentation/"
-  },
-  "fiserv": {
+   "act": "Fighting fraud",
+   "ind": "Financial services",
+   "co": "Fiserv",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "Two-thirds",
+   "unit": "less time to decide on a risk hold",
+   "how": "Agents review held payments for Clover merchants. False alarms also fell by more than 40%.",
    "g": "Company",
    "t": "Fiserv, Q3 2026 earnings call",
-   "n": "Statement by the CEO, 3 November 2026.",
-   "u": "https://www.webull.com/news/15860232425413632"
+   "u": "https://www.webull.com/news/15860232425413632",
+   "note": "Statement by the CEO."
   },
-  "hippo": {
+  {
+   "act": "Handling claims",
+   "ind": "Financial services",
+   "co": "Hippo",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "9 in 10",
+   "unit": "first claim reports completed by the agent",
+   "how": "A voice agent takes the first call about a loss and records the details.",
    "g": "Company",
    "t": "AI Media House, on Hippo’s Q3 2026 call",
-   "n": "One report of the CEO’s remarks. Confirm against the transcript.",
-   "u": "https://aimmediahouse.com/banking/hippos-ai-claims-agent-succeeds-on-9-in-10-first-loss-reports"
+   "u": "https://aimmediahouse.com/banking/hippos-ai-claims-agent-succeeds-on-9-in-10-first-loss-reports",
+   "note": "One report of the CEO’s remarks."
   },
-  "chr": {
+  {
+   "act": "Discovering medicines",
+   "ind": "Healthcare and pharma",
+   "co": "Sanofi",
+   "place": "France",
+   "reg": "Europe",
+   "bt": "Faster work",
+   "big": "1 year",
+   "unit": "or more saved on an asthma treatment",
+   "how": "AI modelling let the team skip a separate dose-selection study for lunsekimig.",
    "g": "Company",
-   "t": "C.H. Robinson agent expansion, employee post",
-   "n": "Weakest source on the page. Replace it with a company release.",
-   "u": "https://nl.linkedin.com/in/remco-bos-14345694"
+   "t": "Reuters, November 2026",
+   "u": "https://finance.yahoo.com/healthcare/articles/big-pharma-eye-anthropic-says-110145414.html",
+   "note": "Company statement reported by Reuters."
   },
-  "siemens": {
+  {
+   "act": "Writing patient notes",
+   "ind": "Healthcare and pharma",
+   "co": "Five medical centres",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "16 min",
+   "unit": "of paperwork saved per 8 hours of care",
+   "how": "AI listens to the visit and drafts the note. Of 1,800 clinicians studied, frequent users saved 27 minutes.",
+   "g": "Independent",
+   "t": "STAT, on the multisite study",
+   "u": "https://www.statnews.com/2026/04/01/ai-ambient-scribes-modest-time-savings-clinical-documentation/",
+   "note": "Measured by researchers. No clear drop in after-hours work."
+  },
+  {
+   "act": "Running the factory floor",
+   "ind": "Manufacturing",
+   "co": "Sauder Woodworking",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Faster work",
+   "big": "93%",
+   "unit": "less time to switch a line between products",
+   "how": "Supervisors ask an assistant what is slowing the line. The gain came from the whole system, not the agent alone.",
    "g": "Vendor",
-   "t": "Siemens, Industrial AI in manufacturing",
-   "n": "Published by the supplier of the product.",
-   "u": "https://www.siemens.com/en-us/company/insights/us-stories/industrial-ai-manufacturing-changes/"
+   "t": "Redzone announcement, August 2026",
+   "u": "https://www.businesswire.com/news/home/20260818791618/en/Sauder-Woodworking-Cuts-Changeover-Time-by-93-and-Boosts-Productivity-by-40-with-Redzones-Agentic-AI",
+   "note": "Published by the supplier."
   },
-  "echostar": {
-   "g": "Vendor",
-   "t": "AWS, how EchoStar put AI in every employee’s hands",
-   "n": "Published by the supplier of the product.",
-   "u": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/"
-  },
-  "retail": {
+  {
+   "act": "Selling online",
+   "ind": "Retail and consumer",
+   "co": "Lowe’s",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "More sales",
+   "big": "3 times",
+   "unit": "the conversion rate when shoppers use its assistant",
+   "how": "Mylow answers home-improvement questions and suggests products. Keen buyers may simply use it more.",
    "g": "Company",
    "t": "AI Media House, Retail AI in 2026",
-   "n": "Reports Lowe’s own comparison, not a controlled test.",
-   "u": "https://aimmediahouse.com/retail/retail-ai-in-2026-what-moved-revenue-and-what-didnt"
+   "u": "https://aimmediahouse.com/retail/retail-ai-in-2026-what-moved-revenue-and-what-didnt",
+   "note": "A comparison of users, not a controlled test."
   },
-  "techm": {
-   "g": "Company",
-   "t": "Tech Mahindra and Google Cloud announcement",
-   "n": "3 December 2026. A plan, not a result.",
-   "u": "https://www.zawya.com/en/press-release/companies-news/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-2735857"
-  },
-  "gartner": {
-   "g": "Analyst",
-   "t": "Gartner, Top Strategic Technology Trends for 2027",
-   "n": "Analyst opinion, October 2026.",
-   "u": "https://www.gartner.com/en/articles/top-technology-trends-2027"
-  },
-  "cancel": {
-   "g": "Analyst",
-   "t": "Gartner, forecast on agentic AI project cancellations",
-   "n": "A prediction made in June 2025.",
-   "u": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
-  },
-  "infotech": {
-   "g": "Analyst",
-   "t": "Info-Tech Research Group, AI Trends 2027",
-   "n": "Analyst opinion, December 2026.",
-   "u": "https://www.infotech.com/about/press-releases/infotech-s-2027-ai-trends-report-identifies-four-critical-shifts-enterprises-must-navigate-to-deliver-ai-results"
-  },
-  "citi": {
-   "g": "Company",
-   "t": "Lucidate, on hours saved by AI coding in banks",
-   "n": "Secondary analysis of Citi’s own figure.",
-   "u": "https://lucidate.substack.com/p/banks-have-counted-the-hours-their"
-  },
-  "desk": {
+  {
+   "act": "Helping all staff",
+   "ind": "Technology and telecom",
+   "co": "EchoStar",
+   "place": "United States",
+   "reg": "North America",
+   "bt": "Wider reach",
+   "big": "91%",
+   "unit": "of staff with access are active users",
+   "how": "More than 8,000 people got an assistant, and they built over 6,000 agents. About one trained champion supports every 50 staff.",
    "g": "Vendor",
-   "t": "Eesel, can AI handle IT support tickets?",
-   "n": "Vendor guide. Includes the 15% InDebted example.",
-   "u": "https://www.eesel.ai/blog/can-ai-handle-it-support-tickets"
+   "t": "AWS, on EchoStar",
+   "u": "https://aws.amazon.com/blogs/industries/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+   "note": "Shows use. No time or money saving was published."
   },
-  "desk2": {
+  {
+   "act": "Calling customers",
+   "ind": "Financial services",
+   "co": "Mahindra Finance",
+   "place": "India",
+   "reg": "Asia-Pacific",
+   "bt": "Wider reach",
+   "big": "1 crore",
+   "unit": "calls made in 12 Indian languages",
+   "how": "Voice agents handle payment reminders, collections and cross-selling.",
+   "g": "Company",
+   "t": "Voice and Data",
+   "u": "https://www.voicendata.com/artificialintelligence/mahindra-finance-expands-voice-ai-deployment-with-sarvam-12515960",
+   "note": "Shows volume. No business result was published."
+  },
+  {
+   "act": "Processing applications",
+   "ind": "Government",
+   "co": "Osaka City with Hitachi",
+   "place": "Japan",
+   "reg": "Asia-Pacific",
+   "bt": "Faster work",
+   "big": "Up to 40%",
+   "unit": "less work time in a trial",
+   "how": "An agent checks staff commuting-allowance claims, about 10,000 a year.",
    "g": "Vendor",
-   "t": "Sim, IT ticket deflection benchmarks for 2026",
-   "n": "Includes the 88% Broadcom figure reported by Moveworks.",
-   "u": "https://www.sim.ai/library/realistic-it-ticket-deflection-ai-resolution-rate-benchmarks-2026"
-  },
-  "rbi": {
-   "g": "Regulator",
-   "t": "RBI model risk guidance 2026, summary by TaxGuru",
-   "n": "A summary, not the RBI text. Confirm the start date with RBI.",
-   "u": "https://taxguru.in/rbi/rbi-issues-final-guidance-regulatory-principles-model-risk-management-2026.html"
-  },
-  "harness": {
-   "g": "Survey",
-   "t": "Harness, State of AI Agent Security 2026",
-   "n": "700 respondents, September 2026. Paid for by a security vendor.",
-   "u": "https://www.harness.io/press-and-news/ai-agents-repeat-security-incidents"
-  },
-  "aim": {
-   "g": "Company",
-   "t": "Analytics India Magazine, enterprise AI deployments in India in 2026",
-   "n": "Press roundup of company-reported figures.",
-   "u": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026"
-  },
-  "voice": {
-   "g": "Company",
-   "t": "Voice and Data, on Mahindra Finance voice AI",
-   "n": "Figures from the two companies involved.",
-   "u": "https://www.voicendata.com/artificialintelligence/mahindra-finance-expands-voice-ai-deployment-with-sarvam-12515960"
-  }
- },
- "signals": [
-  {
-   "when": "3 December 2026",
-   "n": "RBI sets rules for AI agents in lending institutions",
-   "what": "Its final model risk guidance covers banks and NBFCs. It asks for action limits, human authorisation for some actions, traceability and a kill switch. Lenders also answer for AI they buy from vendors. Reports differ on the start date: one says 1 April 2027, another says there is no single deadline.",
-   "use": "Build the helpdesk agent to these controls. It then doubles as a reference for banking clients.",
-   "s": "rbi"
-  },
-  {
-   "when": "December 2026",
-   "n": "81% had a security incident involving an AI agent",
-   "what": "Harness surveyed 700 security leaders in five countries, including India. In 62% of organisations an agent had reached data or systems outside its scope. Harness sells security products.",
-   "use": "Give our agent its own limited account, and test that it cannot go beyond it.",
-   "s": "harness"
-  },
-  {
-   "when": "22 December 2026",
-   "n": "Infosys, TCS and Wipro put Copilot in front of 3 lakh staff",
-   "what": "A year-end review of Indian deployments lists the rollout. It also notes that almost no company published how accurate its models are.",
-   "use": "We can’t win on scale. We can win by publishing accuracy and results.",
-   "s": "aim"
-  },
-  {
-   "when": "2026, year-end review",
-   "n": "Mahindra Finance passes 1 crore AI voice calls",
-   "what": "The agents work in 12 Indian languages on Sarvam’s platform, for payment reminders, collections and cross-selling. Call volume is reported, but the business result is not.",
-   "use": "Consider Indian-language voice for the later intake agent.",
-   "s": "voice"
+   "t": "Hitachi and Osaka City, March 2026",
+   "u": "https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/files/2026/03/0326.pdf",
+   "note": "A demonstration, not yet in full use. In Japanese."
   }
  ],
  "strip": [
   {
    "k": "New",
    "t": "RBI sets rules for AI agents at banks and NBFCs",
-   "h": "#latest"
+   "h": "#new"
   },
   {
    "k": "New",
    "t": "81% of firms surveyed had an AI agent security incident",
-   "h": "#latest"
+   "h": "#new"
   },
   {
    "k": "Emerging",
    "t": "Agents are getting their own identity and live controls",
-   "h": "#trends"
+   "h": "#new"
   },
   {
-   "k": "Emerging",
-   "t": "IT firms are becoming their own first AI client",
-   "h": "#trends"
+   "k": "For our CoE",
+   "t": "Tools we can use and four POCs to try",
+   "h": "#tools"
+  }
+ ],
+ "steps": [
+  {
+   "v": 80,
+   "l": "say AI makes them personally more productive"
+  },
+  {
+   "v": 37,
+   "l": "say it has added anything to company profit"
+  },
+  {
+   "v": 6,
+   "l": "are high performers, with at least 5% of profit linked to AI"
+  }
+ ],
+ "news": [
+  {
+   "k": "3 December 2026",
+   "n": "RBI sets rules for AI agents",
+   "w": "Final guidance for banks and NBFCs asks for action limits, human authorisation for some actions, traceability and a kill switch. Reports differ on the start date.",
+   "t": "TaxGuru summary",
+   "u": "https://taxguru.in/rbi/rbi-issues-final-guidance-regulatory-principles-model-risk-management-2026.html"
+  },
+  {
+   "k": "December 2026",
+   "n": "81% had a security incident with an AI agent",
+   "w": "From a survey of 700 security leaders in five countries, including India. The sponsor, Harness, sells security products.",
+   "t": "Harness",
+   "u": "https://www.harness.io/press-and-news/ai-agents-repeat-security-incidents"
+  },
+  {
+   "k": "3 December 2026",
+   "n": "Tech Mahindra plans AI agents for 50,000 staff",
+   "w": "It will use Gemini Enterprise internally first, then sell the experience to clients. No results yet.",
+   "t": "Announcement",
+   "u": "https://www.zawya.com/en/press-release/companies-news/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-2735857"
+  }
+ ],
+ "trends": [
+  {
+   "n": "Large firms are moving from assistants to agents",
+   "w": "40% of companies above $1 billion in revenue are scaling agents, up from 27% a year earlier.",
+   "t": "McKinsey survey, summary",
+   "u": "https://oometa.ai/en/insights/mckinsey-state-of-ai-2026-scaling-vs-ebit"
+  },
+  {
+   "n": "Every agent gets an identity",
+   "w": "Gartner’s top 2027 trends include agent identity, so each agent can be tracked and limited like an employee.",
+   "t": "Gartner",
+   "u": "https://www.gartner.com/en/articles/top-technology-trends-2027"
+  },
+  {
+   "n": "Control happens while the agent works",
+   "w": "Info-Tech expects policy documents to give way to automated, real-time oversight.",
+   "t": "Info-Tech",
+   "u": "https://www.infotech.com/about/press-releases/infotech-s-2027-ai-trends-report-identifies-four-critical-shifts-enterprises-must-navigate-to-deliver-ai-results"
+  }
+ ],
+ "tools": [
+  {
+   "n": "Models",
+   "p": "The engine that reads, writes and reasons",
+   "o": [
+    [
+     "Hosted",
+     "Claude, Gemini, GPT"
+    ],
+    [
+     "Open, can run on our servers",
+     "Llama, Mistral, Qwen"
+    ],
+    [
+     "Indian languages",
+     "Sarvam 30B and 105B, open under Apache 2.0"
+    ]
+   ],
+   "use": "Compare two hosted and one open model on our own examples."
+  },
+  {
+   "n": "Agent builders",
+   "p": "Code frameworks that plan steps and call tools",
+   "o": [
+    [
+     "Options",
+     "CrewAI, Google ADK, LangGraph, Microsoft Agent Framework"
+    ]
+   ],
+   "use": "Choose when the process is unusual or needs tight control."
+  },
+  {
+   "n": "Ready-made platforms",
+   "p": "Build, run and manage agents with less code",
+   "o": [
+    [
+     "Options",
+     "Amazon Bedrock AgentCore, Gemini Enterprise, Microsoft Copilot Studio"
+    ]
+   ],
+   "use": "Start with the one that matches our current cloud and licences."
+  },
+  {
+   "n": "Connectors",
+   "p": "Shared standards that link agents to systems and to each other",
+   "o": [
+    [
+     "Agent to tools",
+     "MCP"
+    ],
+    [
+     "Agent to agent",
+     "A2A"
+    ]
+   ],
+   "use": "Ask for MCP support, so we can change models later."
+  },
+  {
+   "n": "Controls and testing",
+   "p": "Keeps the agent safe and proves it works",
+   "o": [
+    [
+     "Controls",
+     "Own identity, limited access, human approval, audit record"
+    ],
+    [
+     "Testing",
+     "A fixed set of past cases with known answers"
+    ]
+   ],
+   "use": "AgentTrust fits here. Use it in every POC."
+  }
+ ],
+ "pocs": [
+  {
+   "n": "Employee help agent",
+   "frm": "IBM",
+   "w": "Answers common HR and IT questions from our own policies.",
+   "tools": "Ready-made platform, hosted model",
+   "m": "Questions settled without a person",
+   "e": "About 6 weeks"
+  },
+  {
+   "n": "Code assistant trial",
+   "frm": "Microsoft and Accenture",
+   "w": "Gives one team the tool and compares it with a similar team.",
+   "tools": "Coding assistant, hosted model",
+   "m": "Tasks completed and defects",
+   "e": "About 8 weeks"
+  },
+  {
+   "n": "Reconciliation agent",
+   "frm": "Morgan Stanley",
+   "w": "Finds mismatches, suggests a fix and waits for approval.",
+   "tools": "Agent builder, MCP, approval step",
+   "m": "Hours per reconciliation",
+   "e": "About 8 weeks"
+  },
+  {
+   "n": "Indian-language voice agent",
+   "frm": "Mahindra Finance and Hippo",
+   "w": "Takes a first request by phone and hands it to a person.",
+   "tools": "Sarvam or similar, speech tools",
+   "m": "Complete requests captured",
+   "e": "About 10 weeks"
   }
  ]
 }
